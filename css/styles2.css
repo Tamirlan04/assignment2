@@ -64,9 +64,9 @@ footer {
 }
 .divider {
   width: 90%;
-  margin: 40px auto 20px; /* отступ сверху и снизу */
+  margin: 40px auto 20px; 
   border: 0;
-  border-top: 2px solid #ccc; /* сама линия */
+  border-top: 2px solid #ccc; 
 }
 .second-container {
   width: 800px;
@@ -83,7 +83,6 @@ footer {
   margin: 20px 0;
 }
 
-/* Стилизация кнопки */
 .home-button {
   display: inline-block;
   padding: 10px 20px;
